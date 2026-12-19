@@ -4,8 +4,8 @@ The system is currently being designed and tested. A preview will hopefully be a
 
 ## Which elements are planned:
 
-Manjida.Elements.Axis
-Manjida.Elements.Button
+- Manjida.Elements.Axis
+- Manjida.Elements.Button
 Manjida.Elements.ButtonBar
 Manjida.Elements.CheckBox
 Manjida.Elements.Cluster
